@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" alt="NOVA demo: grounded, takeoff, gate opens, people detected" width="85%">
+
 </p>
 
 ## Why I built this
