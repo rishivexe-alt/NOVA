@@ -197,8 +197,7 @@ If you're working on something similar, or see a better way to do any of this, p
 
 Built on [PX4](https://px4.io), [ROS 2](https://docs.ros.org/en/jazzy/), [Gazebo](https://gazebosim.org),
 [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) and [Foxglove](https://foxglove.dev).
-The mock-streaming concept, HUD and feed-select topic come from the `drone_ai` package by N Harsha
-([notice](THIRD_PARTY.md)). Aerial clips in the screenshots are from [Mixkit](https://mixkit.co).
+Aerial clips in the screenshots are from [Mixkit](https://mixkit.co).
 
 ## License
 
