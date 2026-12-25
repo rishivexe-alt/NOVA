@@ -1,0 +1,24 @@
+flight_gate:
+  ros__parameters:
+    status_topic: /fmu/out/vehicle_status_v4   # _v4 = VehicleStatus version in this PX4 commit
+    land_topic: /fmu/out/vehicle_land_detected
+    status_timeout_s: 3.0        # wall-clock seconds; see flight_logic.py
+    land_timeout_s: 6.0
+    airborne_debounce_s: 0.5
+    landed_debounce_s: 0.5
+
+vision:
+  ros__parameters:
+    source: mock                 # mock | gazebo
+    standby_video: ~/NOVA/videos/standby.mp4
+    action_video: ~/NOVA/videos/action.mp4
+    camera_topic: /camera/image_raw
+    model: ~/NOVA/models/yolov8n.pt
+    width: 640
+    height: 480
+    inference_fps: 5.0
+    inference_size: 512          # multiple of 32; smaller is faster but misses small people
+    confidence: 0.35
+    jpeg_quality: 70
+    torch_threads: 2
+    gate_timeout_s: 1.0

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# ROS 2 workspace
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+ros2_ws/px4_version.txt
+ros2_ws/src/px4_msgs/
+
+# Downloaded or generated
+tools/
+models/
+videos/*.mp4
+*.pt
+*.ulg

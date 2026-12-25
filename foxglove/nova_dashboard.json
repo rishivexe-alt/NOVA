@@ -1,0 +1,24 @@
+{
+  "configById": {
+    "Image!nova": {"imageMode": {"imageTopic": "/ai/annotated_image/compressed"}, "foxglovePanelTitle": "NOVA camera"},
+    "RawMessages!status": {"topicPath": "/ai/status.data", "foxglovePanelTitle": "AI status"},
+    "RawMessages!state": {"topicPath": "/drone/flight_state.data", "foxglovePanelTitle": "Flight state"},
+    "RawMessages!system": {"topicPath": "/drone/system_status.status[0]", "expansion": "all", "foxglovePanelTitle": "System status"},
+    "Indicator!gate": {"path": "/drone/ai_enable.data", "style": "background", "fallbackColor": "#666666", "fallbackLabel": "AI OFF", "rules": [{"operator": "=", "rawValue": "true", "color": "#1a9850", "label": "AI ON"}], "foxglovePanelTitle": "AI gate"},
+    "Plot!fps": {"paths": [{"value": "/ai/inference_fps.data", "enabled": true, "timestampMethod": "receiveTime", "label": "Inference FPS"}], "followingViewWidth": 60, "minYValue": 0, "foxglovePanelTitle": "Inference FPS"}
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {"speed": 1},
+  "layout": {
+    "direction": "row",
+    "first": {
+      "direction": "column",
+      "first": {"direction": "column", "first": "RawMessages!state", "second": "Indicator!gate", "splitPercentage": 50},
+      "second": {"direction": "column", "first": "RawMessages!status", "second": "RawMessages!system", "splitPercentage": 28},
+      "splitPercentage": 38
+    },
+    "second": {"direction": "column", "first": "Image!nova", "second": "Plot!fps", "splitPercentage": 74},
+    "splitPercentage": 32
+  }
+}

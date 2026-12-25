@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest flake8
+      - name: Unit tests
+        run: python -m pytest -q test
+        working-directory: ros2_ws/src/nova_drone_ai
+      - name: Lint
+        run: flake8 --max-line-length 100 ros2_ws/src/nova_drone_ai scripts
+      - name: Check shell scripts
+        run: for f in scripts/*.sh; do bash -n "$f"; done
