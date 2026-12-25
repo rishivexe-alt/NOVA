@@ -3,13 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../actions/workflows/ci.yml"><img src="../../actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/ROS%202-Jazzy-22314E?logo=ros" alt="ROS 2 Jazzy">
-  <img src="https://img.shields.io/badge/PX4-v1.18-0a7ea4" alt="PX4 v1.18">
-  <img src="https://img.shields.io/badge/Gazebo-Harmonic-f58113" alt="Gazebo Harmonic">
-  <img src="https://img.shields.io/badge/YOLOv8-Nano-6f42c1" alt="YOLOv8 Nano">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2dd4bf" alt="MIT License"></a>
+ 
 </p>
 
 <p align="center">
